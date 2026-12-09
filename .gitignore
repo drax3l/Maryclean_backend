@@ -56,6 +56,7 @@ composer.phar
 !/writable/debugbar/index.html
 
 # Logs y archivos temporales
+/temp_dump.txt
 php_errors.log
 *.log
 *.cache
